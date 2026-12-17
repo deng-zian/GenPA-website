@@ -3374,7 +3374,7 @@ p {
 }
 .hero-venue {
   margin-top: 14px;
-  color: var(--accent);
+  color: #922b38;
   font-size: clamp(18px, 2vw, 22px);
   font-weight: 650;
   line-height: 1.3;
